@@ -9,3 +9,7 @@ recently i discoverd JS is able to build 3d game and also has even few
 games engines too! this is only a test to try it out with documents + ChatGPT
 
 [View it Live!](https://tamana543.github.io/3D-animation-/)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
